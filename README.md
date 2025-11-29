@@ -1,4 +1,6 @@
 # MERN Testing Project
+<img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/acc4eb24-1ea8-43ab-b9e8-cbb724ec8d97" />
+<img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/e171bea4-9f9e-4b43-b6d6-78f36d71a99a" />
 
 This project demonstrates comprehensive testing across the MERN stack (MongoDB, Express.js, React, Node.js), including unit tests, integration tests, end-to-end tests, debugging techniques, and test coverage reporting.
 
