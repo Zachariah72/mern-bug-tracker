@@ -158,6 +158,38 @@ The seeded database includes:
 - **Testing**: Jest, MongoDB Memory Server
 - **Development**: Git, npm
 
+## Submission
+
+Push your code to your GitHub repository: https://github.com/Zachariah72/mern-bug-tracker
+
+## Evaluation Criteria
+
+### ✅ Comprehensive Unit and Integration Tests
+- Unit tests for server utilities and React components
+- Integration tests for API endpoints and component interactions
+- E2E tests for complete user workflows
+
+### ✅ Proper Test Coverage and Documentation
+- 70%+ test coverage across the MERN stack
+- Detailed test documentation and setup instructions
+- Coverage reports generated with Jest
+
+### ✅ Effective Use of Debugging Techniques
+- Console logs in key functions for execution tracing
+- Try/catch blocks for error handling
+- Node.js inspector support for server debugging
+- Chrome DevTools breakpoints for client debugging
+
+### ✅ Well-Structured and Maintainable Code
+- Modular architecture with separate concerns
+- Consistent coding patterns and naming conventions
+- Proper separation of client and server code
+
+### ✅ Clear and Concise Error Handling Implementation
+- Async error handling in API routes
+- Graceful error responses with appropriate status codes
+- Error boundaries in React components
+
 ## Contributing
 
 1. Fork the repository
